@@ -62,7 +62,7 @@ El proyecto fue diseñado para demostrar conceptos fundamentales de Spring Boot 
 ### 1. Clonar el Repositorio
 
 ```bash
-git clone <URL_DEL_REPOSITORIO>
+git clone https://github.com/Cstnpbl/SpringbootTareas.git
 cd tareas
 ```
 
@@ -438,41 +438,3 @@ Este proyecto consolidó mi comprensión de Spring Boot como framework empresari
 📧 Legajo: **48676**  
 🎓 Universidad Tecnológica Nacional (UTN)  
 📅 Fecha: Noviembre 2025
-
----
-
-## 📄 Licencia
-
-Este proyecto fue desarrollado con fines educativos como parte del curso de programación en la UTN.
-
----
-
-## 🤝 Contribuciones
-
-Si deseas contribuir a este proyecto:
-
-1. Fork el repositorio
-2. Crea una rama para tu feature (`git checkout -b feature/NuevaFuncionalidad`)
-3. Commit tus cambios (`git commit -m 'Agrega nueva funcionalidad'`)
-4. Push a la rama (`git push origin feature/NuevaFuncionalidad`)
-5. Abre un Pull Request
-
----
-
-## 📞 Contacto y Soporte
-
-Para consultas sobre este proyecto:
-- 📧 Email: [Tu email universitario]
-- 💼 LinkedIn: [Tu perfil de LinkedIn]
-- 🐙 GitHub: [Tu usuario de GitHub]
-
----
-
-<div align="center">
-
-**⭐ Si este proyecto te fue útil, considera darle una estrella ⭐**
-
-Desarrollado con ❤️ usando Spring Boot
-
-</div>
-

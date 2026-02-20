@@ -434,7 +434,6 @@ Este proyecto consolidó mi comprensión de Spring Boot como framework empresari
 
 ## 👤 Autor
 
-**Cristian Gonzalo Puebla**  
-📧 Legajo: **48676**  
+**Cristian Gonzalo Puebla**    
 🎓 Universidad Tecnológica Nacional (UTN)  
 📅 Fecha: Noviembre 2025
